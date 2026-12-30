@@ -6,7 +6,7 @@ Every geographical point and trivia excerpt in this folder is derived from the l
 
 ## Open the map
 
-`geo/kumaon-geotag-map.html` is a self-contained offline map (inline OSM/ODbL boundaries, no CDN, no tiles). Always-on floating labels name the mapped places and treks; hovering any point opens a larger floating card, and clicking opens coordinates plus cited book excerpts.
+`geo/kumaon-geotag-map.html` is a self-contained offline map (inline OSM/ODbL boundaries, no CDN, no tiles). Always-on floating labels name the mapped places and treks and stay a constant screen size through zoom; hovering any point opens a floating card, and clicking opens a movable detail card (drag its `DRAG TO MOVE` bar) with coordinates and cited book excerpts.
 
 ## Treks layer and difficulty ranking
 
