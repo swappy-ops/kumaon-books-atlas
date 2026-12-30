@@ -184,7 +184,8 @@ document.getElementById('detail').addEventListener('pointerdown',e=>{
  const curL=d.offsetLeft,curT=d.offsetTop;
  d.style.bottom='auto';d.style.left=curL+'px';d.style.top=curT+'px';
  detDrag={dx:e.clientX-r.left-curL,dy:e.clientY-r.top-curT};
- d.setPointerCapture(e.pointerId);e.preventDefault();
+ try{d.setPointerCapture(e.pointerId)}catch(_){}
+ e.preventDefault();
 });
 document.getElementById('detail').addEventListener('pointermove',e=>{
  if(!detDrag)return;
