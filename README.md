@@ -1,6 +1,8 @@
-# Kumaon Books — Geotagged Places and Trivia
+﻿# Kumaon Books â€” Geotagged Places and Trivia
 
 Every geographical point and trivia excerpt in this folder is derived from the local `Kumaon Books` corpus and geotagged against the published **Uttarakhand Atlas** data release. No coordinate was invented, interpolated, or substituted with a district headquarters.
+
+**Live map:** https://swappy-ops.github.io/kumaon-books-atlas/
 
 ## Open the map
 
@@ -54,14 +56,14 @@ Every geographical point and trivia excerpt in this folder is derived from the l
 2. **Gazetteer construction** (`scripts/build_gazetteer.py`): verified WGS84 points from `activities`, `protected_areas`, `facilities`, `events` and `safari_zones` (zone points inherit their parent protected-area centroid, flagged `INHERITED_PARENT_PA`). Identical coordinates are merged into one point with all source IDs. Name aliases come from settlement, tehsil, district, official names, alternate names, venue, location and zone fields; generic words are excluded. Where one name maps to several points (e.g. `Dehradun`, 29 candidate points), the canonical representative is the exact-name point closest to the median of candidates, and all candidates remain in `gazetteer.json` for audit. Historical spellings used in the books are mapped to the same verified representatives.
 3. **Matching and trivia** (`scripts/map_points.py`): longest-first word-boundary regex over all pages. One mention per name per page. Context windows expand to sentence boundaries and are scored for dates, measurements and geographic/historical fact words; OCR noise is penalized. Up to 12 diverse-source excerpts per geotagged point and 8 per unmatched historical place are kept in `trivia.csv`.
 4. **Unmatched geography**: a curated historical register (`scripts/historical-places.json`) plus pattern extraction for `Peak/River/Valley/Pass/Lake/Temple/Fort/...` names. Anything absent from the atlas keeps blank coordinates and status `NO_VERIFIED_COORDINATE_IN_ATLAS`. District HQ points from the atlas are marked `UNVERIFIED` upstream, so they are excluded from geotags and listed in `atlas-blank-coordinates.csv`.
-5. **Map and report** (`scripts/build_map.py`, `scripts/build_readme.py`): inline OSM state/district SVG geometry using the atlas projection (`x = 26 + (lon - 77.5) * 104.5`, `y = 26 + (31.5 - lat) * 117.333…`, viewBox `470×580`), with the atlas site's paper-dossier palette.
+5. **Map and report** (`scripts/build_map.py`, `scripts/build_readme.py`): inline OSM state/district SVG geometry using the atlas projection (`x = 26 + (lon - 77.5) * 104.5`, `y = 26 + (31.5 - lat) * 117.333â€¦`, viewBox `470Ã—580`), with the atlas site's paper-dossier palette.
 
 ## Source data and licensing
 
 - Canonical endpoint: `https://swappy-ops.github.io/uttarakhand-atlas/data/uttarakhand-atlas.json` (bundle version 1.0, generated `2026-12-30T03:06:05+00:00`, source commit `29fa09f`).
 - Local copy SHA-256: `b8b70e90d03d8b7387efdbba0f2a27a4c15a91c555c06526139bf6ae4f311b87`. Manifest SHA-256: `96adf0e709b9f8283cec08aac685f211585a8f9e02c2cc3667464cf00402a81d`. The two differ only because the manifest was hashed over CRLF line endings while GitHub Pages serves LF (466,734 vs 458,494 bytes); parsed JSON content and counts match.
 - Manifest: `https://swappy-ops.github.io/uttarakhand-atlas/data/index.json`; boundaries: `https://swappy-ops.github.io/uttarakhand-atlas/data/boundaries.json` (local SHA-256 `85024a571d84e3ed8d67476f936085e8dc5b00c68e4ef1852a0a56ba7348eb2e`, matches manifest).
-- Dataset: CC BY 4.0 · `Uttarakhand Atlas (swappy-ops/uttarakhand-atlas), CC BY 4.0`.
+- Dataset: CC BY 4.0 Â· `Uttarakhand Atlas (swappy-ops/uttarakhand-atlas), CC BY 4.0`.
 - Boundary geometry: Boundary geometry OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright).
 - Atlas notice: Research dataset, not an official guide. Blank coordinates are deliberate; no coordinate was invented, interpolated or substituted with a district HQ. Verify operational status and dates with the cited source before relying on them.
 
@@ -71,3 +73,4 @@ Every geographical point and trivia excerpt in this folder is derived from the l
 - Two proprietary ebook containers (`Life and Work in Benares and Kumaon, 1839-1877` `.mobi`; `The Temple Tiger and More Man-eaters of Kumaon` `.azw3`) were not parsed; no ebook conversion tool is installed.
 - OCR spelling varies (`Dehra Dun`/`Dehradun`, `Naini Tal`/`Nainital`, `Kumaun`/`Kumaon`, `Gurhwal`/`Garhwal`). Historical aliases cover the main variants; residual OCR errors can hide mentions.
 - Trivia excerpts are machine-selected quotations with source and page citations, not a curated fact-check. Verify dates and claims against the cited book and the atlas's own source register before relying on them.
+
