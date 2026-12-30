@@ -24,6 +24,7 @@ const nodes = {};
 const document = {
   getElementById(id) { return nodes[id] || (nodes[id] = makeEl('div')); },
   createElementNS(ns, tag) { return makeEl(tag); },
+  querySelectorAll() { return []; },
 };
 vm.runInNewContext(js, { document, console, Math, Set, Object, Array, String, Number, JSON }, { timeout: 15000 });
 console.log('JS init OK;', nodes.pts.children.length, 'point nodes,',

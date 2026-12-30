@@ -1,0 +1,789 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.74976,
+          29.70017
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-001",
+        "trek_name": "Binsar Zero Point walk",
+        "difficulty": "EASY",
+        "difficulty_rank": 1,
+        "duration": "1-2 h",
+        "distance": "2 km one way",
+        "latitude": "29.70017",
+        "longitude": "79.74976",
+        "geotag_basis": "exact activity site",
+        "district": "Almora",
+        "atlas_ids": "activities:ACT-ALM-LAND-001",
+        "book_mentions": 95,
+        "evidence": "2 km walk to watchtower at ~2,412 m; uneven forest path.",
+        "trivia": [
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "96",
+            "quote": "There are hotels, TRC, PWD and forest dak bungalows in Bageshwar. Binsar (2412m) is 30 Km from Almora and one has to branch off from Kathpuriya (Ayarpani), which lies along the Almora - Takula - Bageshwar route, in order to reach here.",
+            "score": 6,
+            "place": "Bageshwar"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "96",
+            "quote": "Binsar (2412m) is 30 Km from Almora and one has to branch off from Kathpuriya (Ayarpani), which lies along the Almora - Takula - Bageshwar route, in order to reach here.",
+            "score": 5,
+            "place": "Binsar"
+          },
+          {
+            "book": "02 Society and Anthropology / annas-arch-d671753bc1f2",
+            "page": "233",
+            "quote": "Every pargana is well represented at this fair, as Bageshwar is connected with all parts of the district by very good roads, running south to Almora and Binsar, north-west to Baijnath and Garhwal, north to Pindari Glacier and the Johar valley, and east through Thal to Darma.",
+            "score": 4,
+            "place": "Binsar"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.664917,
+          29.650869
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-002",
+        "trek_name": "Kasar Devi & Cranks Ridge walk",
+        "difficulty": "EASY",
+        "difficulty_rank": 1,
+        "duration": "1-2 h",
+        "distance": "",
+        "latitude": "29.650869",
+        "longitude": "79.664917",
+        "geotag_basis": "exact activity site",
+        "district": "Almora",
+        "atlas_ids": "activities:ACT-ALM-LAND-002",
+        "book_mentions": 1,
+        "evidence": "Village paths and sunset ridge; no fees reported.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8683723,
+          30.1714075
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-003",
+        "trek_name": "Khirsu pine & oak forest trails",
+        "difficulty": "EASY",
+        "difficulty_rank": 1,
+        "duration": "1-3 h",
+        "distance": "",
+        "latitude": "30.1714075",
+        "longitude": "78.8683723",
+        "geotag_basis": "exact activity site",
+        "district": "Pauri Garhwal",
+        "atlas_ids": "activities:ACT-PAU-LAND-003",
+        "book_mentions": 0,
+        "evidence": "Well-marked village trails; leeches in monsoon.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.10681,
+          29.42825
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-004",
+        "trek_name": "Abbott Mount nature walks",
+        "difficulty": "EASY",
+        "difficulty_rank": 1,
+        "duration": "Half day",
+        "distance": "",
+        "latitude": "29.42825",
+        "longitude": "80.10681",
+        "geotag_basis": "exact activity site",
+        "district": "Champawat",
+        "atlas_ids": "activities:ACT-CPW-LAND-001",
+        "book_mentions": 0,
+        "evidence": "Forest paths and colonial cottage ruins at ~1,981 m.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.301821,
+          29.111404
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-005",
+        "trek_name": "Gularbhoj wetland walk",
+        "difficulty": "EASY",
+        "difficulty_rank": 1,
+        "duration": "Half day",
+        "distance": "",
+        "latitude": "29.111404",
+        "longitude": "79.301821",
+        "geotag_basis": "exact activity site",
+        "district": "Udham Singh Nagar",
+        "atlas_ids": "activities:ACT-USN-LAND-001",
+        "book_mentions": 0,
+        "evidence": "Village and wetland paths; no formal trail.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.681756,
+          29.837842
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-006",
+        "trek_name": "Lansdowne Tip-n-Top & Tarkeshwar walk",
+        "difficulty": "EASY",
+        "difficulty_rank": 1,
+        "duration": "2-4 h",
+        "distance": "",
+        "latitude": "29.837842",
+        "longitude": "78.681756",
+        "geotag_basis": "exact activity site",
+        "district": "Pauri Garhwal",
+        "atlas_ids": "activities:ACT-PAU-LAND-001",
+        "book_mentions": 14,
+        "evidence": "Marked ridge and temple paths; slip risk in mist.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.109463,
+          29.067379
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-007",
+        "trek_name": "Purnagiri temple trek",
+        "difficulty": "EASY",
+        "difficulty_rank": 1,
+        "duration": "2-4 h",
+        "distance": "",
+        "latitude": "29.067379",
+        "longitude": "80.109463",
+        "geotag_basis": "trailhead (Tanakpur town)",
+        "district": "Champawat",
+        "atlas_ids": "activities:ACT-CPW-LAND-002",
+        "book_mentions": 32,
+        "evidence": "Short steep pilgrimage path; temple hill is away from town coordinate.",
+        "trivia": [
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "111",
+            "quote": "Lohaghat is 62 Km from Pithoragarh and 89 Km from Tanakpur. In 1841, so overcome was Pilgrim (Barron) by its beauty, that he had wondered why the Government of India was not developing it as its summer capital.",
+            "score": 9,
+            "place": "Tanakpur"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "112",
+            "quote": "Champawat Champawat - the former capital of Kumaon 96 A hill separates Lohaghat from Champawat, which is 76 Km from Pithoragarh, 75 Km from Tanakpur and 14 Km from Lohaghat.",
+            "score": 7,
+            "place": "Tanakpur"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "139",
+            "quote": "From Delhi or Lucknow one can reach Kathgodam (285/390 Km) or Tanakpur (380 km). From Tanakpur to Champawat - Lohaghat - Pithoragarh - Jauljibi - Madkot (km) or Kathgodam to Almora - Barechhina - Dhaulachhina - Seraghat - Berinag - Thai - Mun- syari (279 Km).",
+            "score": 6,
+            "place": "Tanakpur"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.213,
+          30.060269
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-008",
+        "trek_name": "Khaliya Top trek",
+        "difficulty": "MODERATE",
+        "difficulty_rank": 2,
+        "duration": "Half day - 1 day",
+        "distance": "6 km one way",
+        "latitude": "30.060269",
+        "longitude": "80.213",
+        "geotag_basis": "exact activity site",
+        "district": "Pithoragarh",
+        "atlas_ids": "activities:ACT-PID-LAND-002",
+        "book_mentions": 0,
+        "evidence": "Beginner-friendly ridge walk to ~3,500 m meadow; weather turns fast.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0426792,
+          30.3514012
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-009",
+        "trek_name": "Chopta - Tungnath - Chandrashila",
+        "difficulty": "MODERATE",
+        "difficulty_rank": 2,
+        "duration": "2-6 h (overnight base)",
+        "distance": "3.5 km one way to Tungnath",
+        "latitude": "30.3514012",
+        "longitude": "79.0426792",
+        "geotag_basis": "exact activity site",
+        "district": "Rudraprayag",
+        "atlas_ids": "activities:ACT-RPR-LAND-004;activities:ACT-RPR-CAMP-002",
+        "book_mentions": 2,
+        "evidence": "Altitude gain and freezing nights at 2,600-3,000 m; monal and musk deer habitat.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6037914,
+          30.816724
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-010",
+        "trek_name": "Dayara Bugyal trek",
+        "difficulty": "MODERATE",
+        "difficulty_rank": 2,
+        "duration": "1 day from base (9 km)",
+        "distance": "9 km to meadow",
+        "latitude": "30.8167240",
+        "longitude": "78.6037914",
+        "geotag_basis": "base villages Raithal / Barsu",
+        "district": "Uttarkashi",
+        "atlas_ids": "activities:ACT-UKT-CAMP-001",
+        "book_mentions": 0,
+        "evidence": "Base at 2,400 m+; village-run homestays and mules available.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.5622911,
+          30.5553074
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-011",
+        "trek_name": "Kuari Pass trek",
+        "difficulty": "MODERATE",
+        "difficulty_rank": 2,
+        "duration": "Multi-day",
+        "distance": "",
+        "latitude": "30.5553074",
+        "longitude": "79.5622911",
+        "geotag_basis": "expedition base (Joshimath / Auli)",
+        "district": "Chamoli",
+        "atlas_ids": "activities:ACT-CHM-LAND-001",
+        "book_mentions": 51,
+        "evidence": "Point is Joshimath/Auli base, not the pass; named in district portal.",
+        "trivia": [
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "25",
+            "quote": "Lipulekh (5122m) in the Kali valley, Lampiyadhura (5533m), Nuwedhura (5650m) in the Kuti valley, Lawedhura (5564m) in the Dhauli E.",
+            "score": 8,
+            "place": "Kali"
+          },
+          {
+            "book": "05 Wildlife and Adventure / annas-arch-fe16ebd3e2a5.pdf",
+            "page": "631",
+            "quote": "The Sarda flows down into the plains from the Himalayas, passing the districts of Naini Tal, Almora and Garhwal which were ceded to India at the Treaty of Sargauli in 1816 at the end of the second Nepalese war.",
+            "score": 5,
+            "place": "Naini Tal"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "23",
+            "quote": "Across Chhiplakot - Panchchuli - Syutapani range flows the Dhauli E. river and after Sinla pass comes the region from Chhota Kailas to Garbyang, which is the catchment area of the river Kuti/Kali.",
+            "score": 4,
+            "place": "Panchchuli"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.02682,
+          30.653402
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-012",
+        "trek_name": "Gaurikund - Kedarnath trek",
+        "difficulty": "HARD",
+        "difficulty_rank": 3,
+        "duration": "1-2 days",
+        "distance": "16 km",
+        "latitude": "30.653402",
+        "longitude": "79.02682",
+        "geotag_basis": "exact activity site",
+        "district": "Rudraprayag",
+        "atlas_ids": "activities:ACT-RPR-LAND-002",
+        "book_mentions": 34,
+        "evidence": "Steep stone path, altitude gain to 3,583 m; medical posts en route.",
+        "trivia": [
+          {
+            "book": "03 Religion and Culture / Holy Himalaya; the religion, traditions, and scenery of -- Oakley, E  ",
+            "page": "164",
+            "quote": "this stream nor the Mandakini, which takes its rise in the glacier of Kedarnath, is so long as the higher branch of the Alakananda river, into which they flow as tributaries, and which has its source in the Rakhas Tal, close to the Mana pass, which crosses over into Tibet at a height of 18,000 feet, and lies about thirty miles to the north-east of Kedarnath as the crow flies.",
+            "score": 6,
+            "place": "Mana Pass"
+          },
+          {
+            "book": "03 Religion and Culture / annas-arch-a3de0929b9f3",
+            "page": "165",
+            "quote": "stream nor the Mandakini, which takes its rise in the glacier of Kedarnath, is so long as the higher branch of the Alakananda river, into which they flow as tributaries, and which has its source in the Eakhas Tal, close to the Mana pass, which crosses over into Tibet at a height of 18,000 feet, and lies about thirty miles to the north-east of Kedarnath as the crow flies.",
+            "score": 6,
+            "place": "Mana Pass"
+          },
+          {
+            "book": "03 Religion and Culture / Holy Himalaya; the religion, traditions, and scenery of -- Oakley, E  ",
+            "page": "164",
+            "quote": "which takes its rise in the glacier of Kedarnath, is so long as the higher branch of the Alakananda river, into which they flow as tributaries, and which has its source in the Rakhas Tal, close to the Mana pass, which crosses over into Tibet at a height of 18,000 feet, and lies about thirty miles to the north-east of Kedarnath as the crow flies.",
+            "score": 6,
+            "place": "Tibet"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.781266,
+          29.809276
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-013",
+        "trek_name": "Pindari Glacier trek",
+        "difficulty": "HARD",
+        "difficulty_rank": 3,
+        "duration": "5-6 days",
+        "distance": "~55 km return",
+        "latitude": "29.809276",
+        "longitude": "79.781266",
+        "geotag_basis": "trailhead base (Bageshwar)",
+        "district": "Bageshwar",
+        "atlas_ids": "activities:ACT-BGS-LAND-001",
+        "book_mentions": 130,
+        "evidence": "Song 1,920 m, Dwali 3,048 m, Phurkia 3,254 m to snout 3,820 m; river crossing.",
+        "trivia": [
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "138",
+            "quote": "From Saung to Pindari glacier HIMALAYA is 36 Km. Ahead of Pindari, the peaks of Chhanguj (6322m), Nanda Khat (6611m), Pawali Dwar (6663m), Nanda Bhanar (6236m), Dangkhal (6050m) and Baljori (5922m) beckon the mountaineer.",
+            "score": 7,
+            "place": "Pindari Glacier"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "130",
+            "quote": "On the sixth day one leaves Phurkia to reach Zero Point (3820 m) and then goes on to see the Pindar river and the Pindari Glacier, which is 3 Km long and.one - fourth Km broad and is connected to the south-western slope of Original from Digitized by V j O O g l C UNIVERSI",
+            "score": 6,
+            "place": "Phurkia"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "138",
+            "quote": "Ahead of Pindari, the peaks of Chhanguj (6322m), Nanda Khat (6611m), Pawali Dwar (6663m), Nanda Bhanar (6236m), Dangkhal (6050m) and Baljori (5922m) beckon the mountaineer.",
+            "score": 6,
+            "place": "Pindari"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.23453,
+          30.06546
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-014",
+        "trek_name": "Milam Glacier trek",
+        "difficulty": "HARD",
+        "difficulty_rank": 3,
+        "duration": "6-8 days",
+        "distance": "59 km one way official route",
+        "latitude": "30.06546",
+        "longitude": "80.23453",
+        "geotag_basis": "base camp (Munsiyari)",
+        "district": "Pithoragarh",
+        "atlas_ids": "activities:ACT-PID-LAND-001",
+        "book_mentions": 198,
+        "evidence": "Cold-weather kit; glacier approach with guide; Johar Valley route.",
+        "trivia": [
+          {
+            "book": "02 Society and Anthropology / annas-arch-d671753bc1f2",
+            "page": "52",
+            "quote": "KEAGARH PASS 17440 CHITICHUN PASS TO GY 17960 M MILAM GLACIER UNTADHURA PASS 17590, I SCALE: 1\"=IMILE KUNGRI BINGRI PASS 18300 JANTI PASS 17000 GORI GLACIER % DUNG 13720 • SITPANI 14080 • SHILLONG 17910 SAMGAON MILAM 11250 ALMORA The Tibetan or Bhotiya region has a very scanty rainfall, since it lies behind the snowy ranges, and such moisture as is deposited falls chiefly during the cold weather in the form of snow.",
+            "score": 9,
+            "place": "Almora"
+          },
+          {
+            "book": "02 Society and Anthropology / annas-arch-d671753bc1f2",
+            "page": "264",
+            "quote": "Its northernmost village is Milam (11,706 feet). The Tibetan marts chiefly frequented by the Joharis are Gynema (Khargon), Chakra, Shivachilam, Darchan, and Gartok.1 Gynema stands at a height of 16,500 feet and is only 25 milcs away from the British-Indian boundary.",
+            "score": 7,
+            "place": "Milam"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "123",
+            "quote": "The Milam glacier is 5 Km from the village. Below the Har Deval peak is the bluish greyish glacier of Milam, from which the river Gori emerges.",
+            "score": 7,
+            "place": "Milam Glacier"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.781266,
+          29.809276
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-015",
+        "trek_name": "Sunderdhunga Valley trek",
+        "difficulty": "HARD",
+        "difficulty_rank": 3,
+        "duration": "8-10 days",
+        "distance": "",
+        "latitude": "29.809276",
+        "longitude": "79.781266",
+        "geotag_basis": "trailhead base (Bageshwar)",
+        "district": "Bageshwar",
+        "atlas_ids": "activities:ACT-BGS-LAND-002",
+        "book_mentions": 0,
+        "evidence": "Remote terrain; experienced trekkers; guide advised.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.62592,
+          30.73598
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-016",
+        "trek_name": "Valley of Flowers trek",
+        "difficulty": "HARD",
+        "difficulty_rank": 3,
+        "duration": "Multi-day",
+        "distance": "",
+        "latitude": "30.73598",
+        "longitude": "79.62592",
+        "geotag_basis": "protected-area centroid",
+        "district": "Chamoli",
+        "atlas_ids": "protected_areas:PA-NP-004",
+        "book_mentions": 0,
+        "evidence": "Centroid of Valley of Flowers NP; UNESCO site, monsoon seasonal.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1647,
+          31.1212
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-017",
+        "trek_name": "Gangotri - Gomukh glacier trek",
+        "difficulty": "HARD",
+        "difficulty_rank": 3,
+        "duration": "Multi-day",
+        "distance": "",
+        "latitude": "31.1212",
+        "longitude": "79.1647",
+        "geotag_basis": "protected-area centroid",
+        "district": "Uttarkashi",
+        "atlas_ids": "protected_areas:PA-NP-005",
+        "book_mentions": 14,
+        "evidence": "Centroid of Gangotri NP; high-altitude Ganga source trail.",
+        "trivia": [
+          {
+            "book": "04 Nature and Botany / Catalogue of the plants of Kumaon and of the adjacent -- Strachey, Ric",
+            "page": "10",
+            "quote": "During the summer months of 1883 I explored very carefully the Bhagirathi or Gangotri Valley, also Jumnotri and the upper portion of the Jumna Valley at elevations between 11,000 and 16,000 ft.",
+            "score": 7,
+            "place": "Bhagirathi"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2807,
+          31.12676
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-018",
+        "trek_name": "Har Ki Dun valley trek",
+        "difficulty": "HARD",
+        "difficulty_rank": 3,
+        "duration": "Multi-day",
+        "distance": "",
+        "latitude": "31.12676",
+        "longitude": "78.2807",
+        "geotag_basis": "protected-area centroid",
+        "district": "Uttarkashi",
+        "atlas_ids": "protected_areas:PA-WLS-003",
+        "book_mentions": 0,
+        "evidence": "Centroid of Govind Pashu Vihar WLS, not the trailhead.",
+        "trivia": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.88965,
+          30.40626
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-019",
+        "trek_name": "Nanda Devi Sanctuary / Inner Sanctuary",
+        "difficulty": "EXPEDITION",
+        "difficulty_rank": 4,
+        "duration": "Multi-day expedition",
+        "distance": "",
+        "latitude": "30.40626",
+        "longitude": "79.88965",
+        "geotag_basis": "protected-area centroid",
+        "district": "Chamoli",
+        "atlas_ids": "protected_areas:PA-NP-003",
+        "book_mentions": 46,
+        "evidence": "Core zone of UNESCO World Heritage Site; restricted access, permits required.",
+        "trivia": [
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "108",
+            "quote": "Chaukori At Chaukori, which is 112 Km (via Gangolihat) and 75 Km (via Thai) from Pithoragarh and 46 Km from Bageshwar, one finds himself amid a tea estate facing Chaukham ba, T rishul, Nanda Devi, Nanda Kot and Panchc- huli.",
+            "score": 7,
+            "place": "Bageshwar"
+          },
+          {
+            "book": "02 Society and Anthropology / annas-arch-d671753bc1f2",
+            "page": "48",
+            "quote": "A 3 THE SNOWY OR CENTRAL HIMALAYAS, WITH A TYPICAL SUB-HIMALAYAN VILLAGE IN THE (1) Nandaghunti, 21,286 feet FOREGROUND The glittering serrate peaks are: (2) Trisul, 23,406 feet (3) Nanda Devi, 25,660 feet (4) Nanda Kot, 22,530 feet",
+            "score": 7,
+            "place": "Nanda Devi"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "122",
+            "quote": "At one end of the village are the temple of Nanda Devi and a Bhojpatra forest. The Martoli peak towers over the Lwa river, village and glacier.",
+            "score": 7,
+            "place": "Nanda Devi"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.781266,
+          29.809276
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-020",
+        "trek_name": "Panwali Dwar & Maiktoli expedition",
+        "difficulty": "EXPEDITION",
+        "difficulty_rank": 4,
+        "duration": "Multi-day expedition",
+        "distance": "",
+        "latitude": "29.809276",
+        "longitude": "79.781266",
+        "geotag_basis": "trailhead base (Bageshwar)",
+        "district": "Bageshwar",
+        "atlas_ids": "activities:ACT-BGS-LAND-005",
+        "book_mentions": 0,
+        "evidence": "High-altitude expedition kit and permits; no current operator verified.",
+        "trivia": [
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "130",
+            "quote": "On the third day reach Khati after crossing Dhakuri pass (2900 m) and Dhakuri. From the Dhakuri Dak bungalow (2621m) one can see the peaks of Nanda Kot (6862 m) and Maiktoli (6803 m).",
+            "score": 7,
+            "place": "Khati"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "130",
+            "quote": "From the Dhakuri Dak bungalow (2621m) one can see the peaks of Nanda Kot (6862 m) and Maiktoli (6803 m).",
+            "score": 6,
+            "place": "Nanda Kot"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "23",
+            "quote": "It would not be incorrect to say that the peaks of Nandaghunti, Trishul, Maiktoli, Nanda Devi, Nanda Khat, Pindari glacier, Nanda Kot and Namik glacier are in the first range of the belt.",
+            "score": 3,
+            "place": "Trishul"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.23453,
+          30.06546
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-021",
+        "trek_name": "Nanda Devi East & Panchachuli expeditions",
+        "difficulty": "EXPEDITION",
+        "difficulty_rank": 4,
+        "duration": "Multi-day expedition",
+        "distance": "",
+        "latitude": "30.06546",
+        "longitude": "80.23453",
+        "geotag_basis": "base camp (Munsiyari)",
+        "district": "Pithoragarh",
+        "atlas_ids": "activities:ACT-PID-LAND-004",
+        "book_mentions": 22,
+        "evidence": "High-altitude expedition kit, acclimatisation and support crew.",
+        "trivia": [
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "139",
+            "quote": "From Laspa Gwar the group can climb on Nandakot, from Mar­ toli to Nandakot and Nanda Devi East, from the M ilam glacier to Hardeval (7151m) and Trishuli (7074m) and from Martoli to Martoli peak also.",
+            "score": 5,
+            "place": "Martoli"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "140",
+            "quote": "From these two points mountaineers can climb the Panchchuli peaks. From Dhakar or Tidang one can climb the Rajrambha peak (6537m) and from Jonglingkang one can scale Chhota Kailas (6191m).",
+            "score": 5,
+            "place": "Panchchuli"
+          },
+          {
+            "book": "06 Travel and Geography / Kumaon Himalaya _ temptations -- Śekhara Pāṭhaka; Anup Sah -- 1st ed_,",
+            "page": "120",
+            "quote": "walks for 35 Km along the banks of the river Madkanya one can reach the base of the Panchchuli peaks, via Narki - Ringu - Kaldip (the last settlement) - Kukuridhar - Bhakuwa Udiyar - Thokdhar - Vakpu - Kirmani Udyar - Rambama Udiyar - Tapovan - Phunga Ki Gair - Mandakini Udiyar - Bhojpatra Van - Selapani.",
+            "score": 4,
+            "place": "Tapovan"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4334237,
+          30.7210725
+        ]
+      },
+      "properties": {
+        "trek_id": "TRK-022",
+        "trek_name": "NIM Uttarkashi mountaineering & expedition base",
+        "difficulty": "EXPEDITION",
+        "difficulty_rank": 4,
+        "duration": "Adventure / BMC 28 days / AMC 28 days",
+        "distance": "",
+        "latitude": "30.7210725",
+        "longitude": "78.4334237",
+        "geotag_basis": "exact activity site",
+        "district": "Uttarkashi",
+        "atlas_ids": "activities:ACT-UKT-LAND-001",
+        "book_mentions": 4,
+        "evidence": "Institutional training: rock, snow and ice craft; established 14 Nov 1965.",
+        "trivia": []
+      }
+    }
+  ]
+}
