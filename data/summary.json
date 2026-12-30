@@ -1,0 +1,13 @@
+{
+  "corpus_pages_scanned": 5757,
+  "corpus_chars": 11877516,
+  "atlas_verified_points": 133,
+  "atlas_points_mentioned_in_books": 63,
+  "total_page_level_mentions": 1962,
+  "distinct_matched_names": 80,
+  "trivia_excerpts": 379,
+  "geotagged_trivia_excerpts": 140,
+  "unmatched_trivia_excerpts": 239,
+  "unmatched_geographic_candidates": 139,
+  "atlas_blank_or_unverified_entities": 89
+}

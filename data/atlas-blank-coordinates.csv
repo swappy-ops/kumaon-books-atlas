@@ -1,0 +1,90 @@
+﻿layer,atlas_id,label,district,latitude,longitude,geotag_status
+activities,ACT-DD-AIR-003,Skydiving,Dehradun,,,BLANK_IN_ATLAS
+activities,ACT-HAR-SAFARI-002,Safari - Rajaji Jhilmil range / Jhilmil Jheel,Haridwar,,,BLANK_IN_ATLAS
+activities,ACT-PAU-AIR-001,Paragliding / aero sports - Pauri claim,Pauri Garhwal,,,BLANK_IN_ATLAS
+activities,ACT-NAI-AIR-001,Pandeygoan paragliding site,Nainital,,,BLANK_IN_ATLAS
+activities,ACT-NAI-LAND-001,Mountain Magic zipline,Nainital,,,BLANK_IN_ATLAS
+activities,ACT-NAI-LAND-002,Mountain Magic giant swing,Nainital,,,BLANK_IN_ATLAS
+activities,ACT-NAI-LAND-003,Mountain Magic rock climbing wall,Nainital,,,BLANK_IN_ATLAS
+activities,ACT-NAI-LAND-004,BaraPathhar and Camels Back rock climbing,Nainital,,,BLANK_IN_ATLAS
+activities,ACT-NAI-LAND-005,Nainital rappelling,Nainital,,,BLANK_IN_ATLAS
+activities,ACT-NAI-LAND-006,Mountain Magic horse riding,Nainital,,,BLANK_IN_ATLAS
+activities,ACT-NAI-LAND-007,Nainital mountaineering club training,Nainital,,,BLANK_IN_ATLAS
+activities,ACT-USN-WATER-002,Giri Sarovar boating,Udham Singh Nagar,,,BLANK_IN_ATLAS
+activities,ACT-USN-WATER-003,Kosi and Pilakhar river angling,Udham Singh Nagar,,,BLANK_IN_ATLAS
+activities,ACT-PAU-SAFARI-002,Corbett Sonanadi zone safari,Pauri Garhwal,,,BLANK_IN_ATLAS
+operators,OP-G-001,OP-G-001,,,,BLANK_IN_ATLAS
+operators,OP-G-002,OP-G-002,,,,BLANK_IN_ATLAS
+operators,OP-G-003,OP-G-003,,,,BLANK_IN_ATLAS
+operators,OP-G-004,OP-G-004,,,,BLANK_IN_ATLAS
+operators,OP-G-005,OP-G-005,,,,BLANK_IN_ATLAS
+operators,OP-G-006,OP-G-006,,,,BLANK_IN_ATLAS
+operators,OP-G-007,OP-G-007,,,,BLANK_IN_ATLAS
+operators,OP-G-008,OP-G-008,,,,BLANK_IN_ATLAS
+operators,OP-G-009,OP-G-009,,,,BLANK_IN_ATLAS
+operators,OP-G-010,OP-G-010,,,,BLANK_IN_ATLAS
+operators,OP-G-011,OP-G-011,,,,BLANK_IN_ATLAS
+operators,OP-G-012,OP-G-012,,,,BLANK_IN_ATLAS
+operators,OP-G-013,OP-G-013,,,,BLANK_IN_ATLAS
+operators,OP-G-014,OP-G-014,,,,BLANK_IN_ATLAS
+operators,OP-G-015,OP-G-015,,,,BLANK_IN_ATLAS
+operators,OP-G-016,OP-G-016,,,,BLANK_IN_ATLAS
+operators,OP-001,OP-001,,,,BLANK_IN_ATLAS
+operators,OP-002,OP-002,,,,BLANK_IN_ATLAS
+operators,OP-003,OP-003,,,,BLANK_IN_ATLAS
+operators,OP-004,OP-004,,,,BLANK_IN_ATLAS
+operators,OP-005,OP-005,,,,BLANK_IN_ATLAS
+operators,OP-006,OP-006,,,,BLANK_IN_ATLAS
+operators,OP-007,OP-007,,,,BLANK_IN_ATLAS
+operators,OP-008,OP-008,,,,BLANK_IN_ATLAS
+operators,OP-009,OP-009,,,,BLANK_IN_ATLAS
+operators,OP-010,OP-010,,,,BLANK_IN_ATLAS
+operators,OP-011,OP-011,,,,BLANK_IN_ATLAS
+operators,OP-012,OP-012,,,,BLANK_IN_ATLAS
+operators,OP-013,OP-013,,,,BLANK_IN_ATLAS
+protected_areas,PA-CR-003,Sitabani Conservation Reserve,Nainital,,,BLANK_IN_ATLAS
+protected_areas,PA-ER-001,Shivalik Elephant Reserve,"Rajaji-Corbett-Shivalik landscape - component protected areas lie in Dehradun, Haridwar, Pauri Garhwal and Nainital districts (full extent unverified)",,,BLANK_IN_ATLAS
+facilities,FAC-003,Almora Mini Zoo,Almora,,,BLANK_IN_ATLAS
+facilities,FAC-005,Chidiyapur,Haridwar,,,BLANK_IN_ATLAS
+facilities,FAC-007,Corbett Interpretation Centre,Nainital,,,BLANK_IN_ATLAS
+facilities,FAC-008,Corbett Butterfly Park,Nainital,,,BLANK_IN_ATLAS
+facilities,FAC-010,"Nature Education Centre, Jolly Grant",Dehradun,,,BLANK_IN_ATLAS
+safari_zones,SF-SITABANI-001,Sitabani Eco-tourism Zone,,,,BLANK_IN_ATLAS
+events,EVT-DD-003,6th Sarmang Dehradun Marathon,Dehradun,,,BLANK_IN_ATLAS
+events,EVT-HAR-003,Kanwar Yatra,Haridwar,,,BLANK_IN_ATLAS
+events,EVT-DD-021,Bissu Mela Jaunsar-Bawar,Dehradun,,,BLANK_IN_ATLAS
+events,EVT-PAU-001,Gindi Mela,Pauri Garhwal,,,BLANK_IN_ATLAS
+events,EVT-TGH-003,Maund Mela Aglar valley,Tehri Garhwal,,,BLANK_IN_ATLAS
+events,EVT-DD-009,Dehradun International Film Festival,Dehradun,,,BLANK_IN_ATLAS
+events,EVT-DD-011,SARAS Food Festival Dehradun,Dehradun,,,BLANK_IN_ATLAS
+events,EVT-DD-013,Ganga Sustainability Run Rishikesh,Dehradun,,,BLANK_IN_ATLAS
+events,EVT-DD-016,Uttarakhand Tribal Festival and Craft Mela Dehradun,Dehradun,,,BLANK_IN_ATLAS
+events,EVT-DD-018,Dehradun Literature Festival,Dehradun,,,BLANK_IN_ATLAS
+events,EVT-DD-019,Uttarakhand Government Yoga Festival,Dehradun,,,BLANK_IN_ATLAS
+events,EVT-HAR-004,Ganga Dussehra Haridwar and Rishikesh,Haridwar,,,BLANK_IN_ATLAS
+events,EVT-UKT-002,Niti Valley Ultra Extreme Run,Uttarkashi,,,BLANK_IN_ATLAS
+events,EVT-UKT-003,Himalayan Endurance Ultra Run,Uttarkashi,,,BLANK_IN_ATLAS
+events,EVT-PAU-004,Ganga Salil,,,,BLANK_IN_ATLAS
+events,EVT-PAU-005,Martola,,,,BLANK_IN_ATLAS
+events,EVT-PAU-006,Shrungi,,,,BLANK_IN_ATLAS
+events,EVT-PAU-007,Kotdwar Kotdwal mela,Pauri Garhwal,,,BLANK_IN_ATLAS
+events,EVT-PID-004,Chhipla Jaat,Pithoragarh,,,BLANK_IN_ATLAS
+events,EVT-CHM-002,Nanda Devi Badi Jat 2026,Chamoli,,,BLANK_IN_ATLAS
+events,EVT-NAI-012,Sadhar Mela,Nainital,,,BLANK_IN_ATLAS
+events,EVT-ALM-011,Kumaon Mahotsav Almora,Almora,,,BLANK_IN_ATLAS
+events,EVT-ALM-012,Ran Almora,Almora,,,BLANK_IN_ATLAS
+events,EVT-ALM-013,Koshi Devi Mela,Almora,,,BLANK_IN_ATLAS
+events,EVT-USN-004,Chaiti Mela Kashipur,Udham Singh Nagar,,,BLANK_IN_ATLAS
+districts,DD,Dehradun,Dehradun,,,UNVERIFIED_ATLAS_HQ
+districts,HAR,Haridwar,Haridwar,,,UNVERIFIED_ATLAS_HQ
+districts,TGH,Tehri Garhwal,Tehri Garhwal,,,UNVERIFIED_ATLAS_HQ
+districts,UKT,Uttarkashi,Uttarkashi,,,UNVERIFIED_ATLAS_HQ
+districts,CHM,Chamoli,Chamoli,,,UNVERIFIED_ATLAS_HQ
+districts,PAU,Pauri Garhwal,Pauri Garhwal,,,UNVERIFIED_ATLAS_HQ
+districts,RPR,Rudraprayag,Rudraprayag,,,UNVERIFIED_ATLAS_HQ
+districts,NAI,Nainital,Nainital,,,UNVERIFIED_ATLAS_HQ
+districts,ALM,Almora,Almora,,,UNVERIFIED_ATLAS_HQ
+districts,PID,Pithoragarh,Pithoragarh,,,UNVERIFIED_ATLAS_HQ
+districts,BGS,Bageshwar,Bageshwar,,,UNVERIFIED_ATLAS_HQ
+districts,CPW,Champawat,Champawat,,,UNVERIFIED_ATLAS_HQ
+districts,USN,Udham Singh Nagar,Udham Singh Nagar,,,UNVERIFIED_ATLAS_HQ
